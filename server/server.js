@@ -38,3 +38,5 @@ const plannerRoutes = require('./routes/plannerRoutes');
 app.use('/api/planner', plannerRoutes);
 // Tell Node to serve your frontend files from the 'client' folder
 app.use(express.static('client'));
+// Add this at the end of server.js
+module.exports = app;

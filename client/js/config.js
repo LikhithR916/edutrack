@@ -6,7 +6,7 @@ const isLocal = window.location.hostname === "localhost" || window.location.host
 // 2. Set the Base URL
 const BASE_URL = isLocal 
     ? "http://localhost:5000" 
-    : "https://your-backend-name.onrender.com";
+    : "https://edutrack.vercel.app/api";
 
 // 3. Define all your specific API paths
 window.API_AUTH = `${BASE_URL}/api/auth`;
